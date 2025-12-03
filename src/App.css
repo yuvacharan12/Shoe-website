@@ -1,0 +1,264 @@
+@import url('https://fonts.googleapis.com/css2?family=Comfortaa:wght@300..700&family=Cuprum:ital,wght@0,400..700;1,400..700&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+body,html{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+  color:white;
+  background-color:#0d0d0d;
+  overflow-x:hidden;
+}
+.navbar{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  width:100%;
+  animation:slideDown 2.5s ease;
+  z-index:10;
+}
+.nav-left{
+  display:flex;
+  align-items: center;
+  gap:10px;
+  padding-left:50px;
+}
+.logo{
+  width:55px;
+}
+.brand{
+  font-size:28px;
+  font-weight:900;
+  text-transform:uppercase;
+  color:#cf9c5d;
+}
+.brand span{
+  color:white;
+}
+.nav-links{
+  list-style-type: none;
+  display:flex;
+  gap:60px;
+}
+.nav-links li{
+  color:white;
+  font-size:15px;
+  text-transform:uppercase;
+  cursor: pointer;
+  font-weight:500;
+  transition: color 0.3s ease;
+}
+.nav-links li:hover{
+  color:#cf9c5d;
+}
+.signin-btn{
+  padding:10px 20px;
+  border:2px solid #cf9c5d;
+  background-color:transparent;
+  border-radius:50px;
+  color:#cf9c5d;
+  font-size:15px;
+  margin-right:50px;
+  cursor: pointer;
+  font-weight:500;
+  transition:0.3s ease;
+}
+.signin-btn:hover{
+  background-color:#cf9c5d;
+  color:#0d0d0d;
+}
+.hero-div{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  width:100%;
+}
+.hero{
+  background-size:cover;
+  background-position:center;
+  height:100vh;
+  display:flex;
+  flex-direction:column;
+  align-items:start;
+}
+.hero-text{
+  text-align:start;
+  padding-left:100px;
+  animation:slideRight 2.5s ease;
+}
+.hero-text h1{
+  font-size:100px;
+  font-weight:900;
+  text-transform: uppercase;
+  color: white;
+  margin:0;
+  line-height:1.1;
+}
+.hero-text h1 span{
+  color:#cf9c5d;
+}
+.hero-text p{
+  font-size:16px;
+  width:500px;
+  color:#c9c9c9;
+  margin-top:20px;
+}
+.hero-buttons{
+  margin-top:40px;
+  display:flex;
+  gap:20px;
+  justify-content:start;
+}
+.btn{
+  padding:12px 36px;
+  border-radius:40px;
+  font-size:16px;
+  font-weight:600;
+  cursor: pointer;
+  transition:all 0.3s;
+}
+.btn.primary{
+  background-color:#cf9c5d;
+  border:2px solid #cf9c5d;
+  color:black;
+}
+
+.btn.primary:hover{
+  background-color:transparent;
+  color:#cf9c5d;
+}
+.btn.outline{
+  background:transparent;
+  border:2px solid #cf9c5d;
+  color:#cf9c5d;
+}
+.btn.outline:hover{
+  background-color:#cf9c5d;
+  color:black;
+}
+.main-shoe-container{
+  display:flex;
+  justify-content:center;
+  margin-top:50px;
+  margin-right:-50px;
+  position: relative;
+  filter: drop-shadow(0px 20px 40px rgba(207,156,93,0.35));
+  animation:floatUp 3s ease-in-out infinite;
+}
+.main-shoe{
+  width:700px;
+  margin-right:100px;
+  transition:transform 0.5s ease;
+}
+.main-shoe:hover{
+  transform:scale(1.1);
+}
+.shoe-div{
+  position:absolute;
+  bottom:100px;
+  right:500px;
+}
+.shoe-gallery{
+  display:flex;
+  gap:20px;
+  margin-top:20px;
+  justify-content:flex-start;
+  padding-left:10%;
+  animation:fadeIn 2.5s ease;
+}
+.thumb{
+  width:100px;
+  cursor: pointer;
+  transition:transform 0.3s, opacity 0.3s;
+  opacity:0.8;
+  border-radius:10px;
+
+}
+.thumb:hover{
+  transform:scale(1.1);
+  opacity:1;
+}
+.thumb.active{
+  border:3px solid #cf9c5d;
+  opacity:1;
+}
+.footer{
+  display:flex;
+  justify-content:flex-start;
+  text-align:center;
+  margin-left:50px;
+  color:#c9c9c9;
+  animation:slideRight 2.5s ease;
+}
+.footer:hover{
+  color:#cf9c5d;
+  font-weight:600; 
+}
+
+@keyframes slideDown {
+  from{
+    opacity:0;
+    transform:translateY(-100px);
+  }
+  to{
+    opacity:1;
+    transform:translateY(0);
+  }
+  
+}
+@keyframes slideRight  {
+  from{
+    opacity:0;
+    transform:translateX(-100px);
+  }
+  to{
+    opacity:1;
+    transform:translateX(0);
+  }
+  
+}
+@keyframes floatUp {
+  0%,100%{
+    transform:translateY(20px);
+  }
+  50%{
+    transform:translateY(0px);
+  }
+  
+}
+@keyframes slideLeft {
+  from{
+    transform:translateX(100px);
+
+  }
+  to{
+    transform:translateX(0);
+  }
+  
+}
+@keyframes fadeIn{
+  from{
+    opacity:0;
+    transform:scale(0.5);
+
+  }
+  to{
+    opacity:1;
+    transform:scale(1);
+  }
+  
+}
+@keyframes scaleIn{
+  0%{
+    opacity:0;
+    transform:scale(0);
+
+  }
+  100%{
+    opacity:1;
+    transform:scale(1);
+  }
+  
+}
+.scale-in{
+  animation: scaleIn 0.6s ease forwards;
+}
